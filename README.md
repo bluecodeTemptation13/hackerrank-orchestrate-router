@@ -1,6 +1,27 @@
-# HackerRank Orchestrate
+# Message Notification Router — HackerRank Orchestrate (August 2026)
 
-Starter repository for the **HackerRank Orchestrate** 24-hour hackathon.
+A personalized WhatsApp notification router built as a solution to the
+**HackerRank Orchestrate** hackathon's Message Notification Router
+challenge. See `code/README.md` for the full architecture, setup, and
+evaluation details.
+
+## About HackerRank Orchestrate
+
+HackerRank Orchestrate is a 24-hour solo hackathon where participants
+build an AI-powered system to a given real-world challenge using any AI
+coding tool of their choice, then defend their design in a 30-minute AI
+Judge interview. This edition's challenge: build a WhatsApp notification
+router that personally decides whether each incoming message should
+interrupt the user now, wait, or be muted.
+
+## This Solution's Results
+
+- **93.33%** action accuracy / **86.67%** message_type accuracy —
+  deterministic rule engine alone, zero LLM calls
+- **96.67%** action accuracy / **90%** message_type accuracy — full
+  pipeline (rules + Claude vision OCR + local Whisper ASR + narrow LLM
+  refinement), validated against the labeled sample set
+
 
 ## Message Notification Router
 
