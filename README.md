@@ -1,4 +1,4 @@
-# Message Notification Router — HackerRank Orchestrate (August 2026)
+# Message Notification Router - HackerRank Orchestrate (August 2026)
 
 A personalized WhatsApp notification router built as a solution to the
 **HackerRank Orchestrate** hackathon's Message Notification Router
