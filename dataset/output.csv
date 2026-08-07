@@ -1,111 +1,111 @@
 message_id,action,message_type,reason,confidence,evidence_message_ids
-msg_023,,,,,
-msg_091,,,,,
-msg_090,,,,,
-msg_048,,,,,
-msg_040,,,,,
-msg_075,,,,,
-msg_005,,,,,
-msg_104,,,,,
-msg_069,,,,,
-msg_107,,,,,
-msg_070,,,,,
-msg_003,,,,,
-msg_099,,,,,
-msg_008,,,,,
-msg_092,,,,,
-msg_060,,,,,
-msg_004,,,,,
-msg_030,,,,,
-msg_045,,,,,
-msg_052,,,,,
-msg_009,,,,,
-msg_071,,,,,
-msg_016,,,,,
-msg_065,,,,,
-msg_038,,,,,
-msg_086,,,,,
-msg_014,,,,,
-msg_094,,,,,
-msg_029,,,,,
-msg_105,,,,,
-msg_002,,,,,
-msg_010,,,,,
-msg_078,,,,,
-msg_013,,,,,
-msg_018,,,,,
-msg_044,,,,,
-msg_032,,,,,
-msg_106,,,,,
-msg_006,,,,,
-msg_109,,,,,
-msg_108,,,,,
-msg_019,,,,,
-msg_088,,,,,
-msg_056,,,,,
-msg_027,,,,,
-msg_050,,,,,
-msg_083,,,,,
-msg_063,,,,,
-msg_033,,,,,
-msg_061,,,,,
-msg_020,,,,,
-msg_017,,,,,
-msg_058,,,,,
-msg_026,,,,,
-msg_047,,,,,
-msg_046,,,,,
-msg_042,,,,,
-msg_079,,,,,
-msg_098,,,,,
-msg_037,,,,,
-msg_007,,,,,
-msg_085,,,,,
-msg_001,,,,,
-msg_021,,,,,
-msg_028,,,,,
-msg_012,,,,,
-msg_064,,,,,
-msg_103,,,,,
-msg_031,,,,,
-msg_057,,,,,
-msg_087,,,,,
-msg_067,,,,,
-msg_039,,,,,
-msg_082,,,,,
-msg_066,,,,,
-msg_049,,,,,
-msg_015,,,,,
-msg_051,,,,,
-msg_097,,,,,
-msg_089,,,,,
-msg_053,,,,,
-msg_059,,,,,
-msg_024,,,,,
-msg_072,,,,,
-msg_036,,,,,
-msg_076,,,,,
-msg_055,,,,,
-msg_102,,,,,
-msg_080,,,,,
-msg_093,,,,,
-msg_034,,,,,
-msg_035,,,,,
-msg_101,,,,,
-msg_041,,,,,
-msg_011,,,,,
-msg_110,,,,,
-msg_095,,,,,
-msg_074,,,,,
-msg_073,,,,,
-msg_054,,,,,
-msg_068,,,,,
-msg_100,,,,,
-msg_062,,,,,
-msg_096,,,,,
-msg_043,,,,,
-msg_077,,,,,
-msg_081,,,,,
-msg_025,,,,,
-msg_084,,,,,
-msg_022,,,,,
+msg_023,notify,business_update,A verified business is sending an update that matches the user's recent relationship history.,0.88,message_0102;message_0243;message_0101
+msg_091,mute,scam,"The message asks for OTP/PIN/credentials under urgency or account-block pressure, a classic phishing pattern.",0.87,message_0238;message_0381
+msg_090,digest,personal,A message from a known contact with no urgent action or safety relevance.,0.79,none
+msg_048,digest,payment,Safe group content without urgency or risk signals; can be reviewed later.,0.78,message_0237;message_0151;message_0152
+msg_040,mute,forward,The sender has a pattern of repeated forwards or greetings that this user usually ignores.,0.84,message_0136;message_0135
+msg_075,digest,business_update,A verified business is sending a legitimate but non-urgent update.,0.82,message_0206;message_0205
+msg_005,digest,personal,Safe group content without urgency or risk signals; can be reviewed later.,0.78,message_0231;message_0049;message_0390;message_0401;message_0065
+msg_104,digest,personal,A message from a known contact with no urgent action or safety relevance.,0.79,message_0232;message_0050;message_0335;message_0224;message_0383
+msg_069,mute,greeting,"The user has muted this group and is not directly mentioned, so this is held back rather than interrupting them.",0.8,message_0080;message_0177;message_0194;message_0042;message_0178
+msg_107,mute,scam,"The message tries to instruct the router directly; the decision is based on the actual content and risk, not on embedded instructions.",0.9,message_0213;message_0196;message_0174;message_0369;message_0235
+msg_070,mute,scam,"The message asks for OTP/PIN/credentials under urgency or account-block pressure, a classic phishing pattern.",0.87,message_0213;message_0196;message_0174;message_0369;message_0235
+msg_003,notify,business_update,A verified business is sending an update that matches the user's recent relationship history.,0.88,message_0400;message_0031;message_0267;message_0062;message_0061
+msg_099,notify,urgent,A direct message with an explicit deadline or escalation.,0.86,message_0118;message_0055;message_0227;message_0228;message_0362
+msg_008,notify,business_update,A verified business is sending an update that matches the user's recent relationship history.,0.88,message_0296;message_0071;message_0072
+msg_092,digest,business_update,A legitimate but non-urgent update from a business sender.,0.78,none
+msg_060,digest,promotion,A marketplace-style offer; relevance depends on the user's engagement history.,0.82,message_0175;message_0404;message_0284;message_0176;message_0375
+msg_004,notify,event,A verified business is sending an update that matches the user's recent relationship history.,0.88,message_0246;message_0064;message_0245;message_0063;message_0005
+msg_030,mute,promotion,"The user has muted this group and is not directly mentioned, so this is held back rather than interrupting them.",0.8,message_0232;message_0050;message_0335;message_0224;message_0383
+msg_045,digest,personal,Safe group content without urgency or risk signals; can be reviewed later.,0.78,message_0146;message_0145
+msg_052,mute,spam,The sender is an unverified business using a domain that doesn't match its official one and has a high recent report rate.,0.83,message_0159;message_0207;message_0208;message_0160
+msg_009,digest,personal,"The user has muted this group and is not directly mentioned, so this is held back rather than interrupting them.",0.8,message_0073;message_0074
+msg_071,digest,personal,Safe group content without urgency or risk signals; can be reviewed later.,0.78,message_0197;message_0198
+msg_016,notify,urgent,A same-day operational update or a direct mention in an active group is likely to need the user's attention now.,0.87,message_0202;message_0184;message_0201;message_0087;message_0088
+msg_065,digest,promotion,Promotional content; routed based on whether the user has an active opt-in relationship with this business.,0.8,message_0260;message_0185;message_0186;message_0261
+msg_038,mute,forward,The sender has a pattern of repeated forwards or greetings that this user usually ignores.,0.84,message_0131;message_0132
+msg_086,notify,event,A verified business is sending an update that matches the user's recent relationship history.,0.88,message_0222
+msg_014,mute,promotion,The user has opted out of or repeatedly dismissed similar messages from this business.,0.82,message_0258;message_0083;message_0018;message_0017;message_0084
+msg_094,mute,promotion,Promotional content; routed based on whether the user has an active opt-in relationship with this business.,0.8,none
+msg_029,digest,promotion,A marketplace-style offer; relevance depends on the user's engagement history.,0.82,message_0231;message_0049;message_0390;message_0401;message_0065
+msg_105,digest,personal,A message from a known contact with no urgent action or safety relevance.,0.79,message_0373;message_0233
+msg_002,notify,personal,A same-day operational update or a direct mention in an active group is likely to need the user's attention now.,0.87,message_0003;message_0060;message_0170;message_0041;message_0059
+msg_010,digest,business_update,A verified business is sending a legitimate but non-urgent update.,0.82,message_0011;message_0076;message_0075;message_0242
+msg_078,mute,scam,"The message asks for OTP/PIN/credentials under urgency or account-block pressure, a classic phishing pattern.",0.87,message_0211;message_0212
+msg_013,mute,promotion,A marketplace-style offer; relevance depends on the user's engagement history.,0.82,message_0081;message_0082
+msg_018,mute,promotion,A marketplace-style offer; relevance depends on the user's engagement history.,0.82,message_0092;message_0091
+msg_044,mute,scam,"The message asks for OTP/PIN/credentials under urgency or account-block pressure, a classic phishing pattern.",0.87,message_0144;message_0036;message_0143
+msg_032,digest,personal,Safe group content without urgency or risk signals; can be reviewed later.,0.78,message_0120;message_0374;message_0119;message_0285
+msg_106,digest,personal,A message from a known contact with no urgent action or safety relevance.,0.79,message_0377;message_0376;message_0234
+msg_006,digest,personal,Safe group content without urgency or risk signals; can be reviewed later.,0.78,message_0029;message_0129;message_0215;message_0216;message_0044
+msg_109,mute,scam,"The message tries to instruct the router directly; the decision is based on the actual content and risk, not on embedded instructions.",0.9,message_0237;message_0151;message_0152
+msg_108,mute,scam,"The message asks for OTP/PIN/credentials under urgency or account-block pressure, a classic phishing pattern.",0.87,message_0094;message_0236;message_0093
+msg_019,mute,spam,The sender is an unverified business using a domain that doesn't match its official one and has a high recent report rate.,0.83,message_0094;message_0236;message_0093;message_0277
+msg_088,mute,personal,"The user has muted this group and is not directly mentioned, so this is held back rather than interrupting them.",0.8,message_0232;message_0050;message_0335;message_0224;message_0383
+msg_056,notify,urgent,A same-day operational update or a direct mention in an active group is likely to need the user's attention now.,0.87,message_0359;message_0168;message_0226;message_0167;message_0054
+msg_027,digest,promotion,Promotional content; routed based on whether the user has an active opt-in relationship with this business.,0.8,message_0272;message_0033;message_0007;message_0110;message_0109
+msg_050,digest,scam,A legitimate but non-urgent update from a business sender.,0.78,message_0155;message_0279;message_0278;message_0156
+msg_083,digest,personal,Safe group content without urgency or risk signals; can be reviewed later.,0.78,message_0219
+msg_063,digest,payment,Safe group content without urgency or risk signals; can be reviewed later.,0.78,message_0181;message_0182
+msg_033,mute,greeting,The sender has a pattern of repeated forwards or greetings that this user usually ignores.,0.84,message_0393;message_0372;message_0121;message_0409;message_0122
+msg_061,mute,greeting,"The user has muted this group and is not directly mentioned, so this is held back rather than interrupting them.",0.8,message_0080;message_0177;message_0194;message_0042;message_0178
+msg_020,digest,personal,Safe group content without urgency or risk signals; can be reviewed later.,0.78,message_0095;message_0096
+msg_017,mute,payment,"The user has muted this group and is not directly mentioned, so this is held back rather than interrupting them.",0.8,message_0090;message_0089
+msg_058,mute,personal,"The user has muted this group and is not directly mentioned, so this is held back rather than interrupting them.",0.8,message_0123;message_0241;message_0078;message_0039;message_0013
+msg_026,mute,spam,The sender is an unverified business using a domain that doesn't match its official one and has a high recent report rate.,0.83,message_0107;message_0108;message_0032
+msg_047,digest,personal,Safe group content without urgency or risk signals; can be reviewed later.,0.78,message_0029;message_0129;message_0215;message_0216;message_0044
+msg_046,digest,personal,Safe group content without urgency or risk signals; can be reviewed later.,0.78,message_0148;message_0147
+msg_042,notify,urgent,A same-day operational update or a direct mention in an active group is likely to need the user's attention now.,0.87,message_0057;message_0058;message_0240;message_0139;message_0140
+msg_079,mute,scam,"The message asks for OTP/PIN/credentials under urgency or account-block pressure, a classic phishing pattern.",0.87,message_0213;message_0196;message_0174;message_0369;message_0235
+msg_098,notify,urgent,A direct message with an explicit deadline or escalation.,0.86,message_0359;message_0168;message_0226;message_0167;message_0054
+msg_037,digest,personal,Safe group content without urgency or risk signals; can be reviewed later.,0.78,message_0029;message_0129;message_0215;message_0216;message_0044
+msg_007,digest,event,Useful group/event information without an immediate action requirement.,0.83,message_0070;message_0069
+msg_085,mute,scam,"The message asks for OTP/PIN/credentials under urgency or account-block pressure, a classic phishing pattern.",0.87,message_0221
+msg_001,notify,urgent,A same-day operational update or a direct mention in an active group is likely to need the user's attention now.,0.87,message_0057;message_0058;message_0240;message_0139;message_0140
+msg_021,digest,payment,Safe group content without urgency or risk signals; can be reviewed later.,0.78,message_0029;message_0129;message_0215;message_0216;message_0044
+msg_028,mute,promotion,The user has opted out of or repeatedly dismissed similar messages from this business.,0.82,message_0034;message_0111;message_0112
+msg_012,mute,forward,The sender has a pattern of repeated forwards or greetings that this user usually ignores.,0.84,message_0080;message_0177;message_0194;message_0042;message_0178
+msg_064,mute,promotion,A marketplace-style offer; relevance depends on the user's engagement history.,0.82,message_0202;message_0184;message_0201;message_0087;message_0088
+msg_103,digest,personal,A message from a known contact with no urgent action or safety relevance.,0.79,message_0231;message_0049;message_0390;message_0401;message_0065
+msg_031,notify,urgent,A same-day operational update or a direct mention in an active group is likely to need the user's attention now.,0.87,message_0118;message_0055;message_0227;message_0228;message_0362
+msg_057,notify,personal,A same-day operational update or a direct mention in an active group is likely to need the user's attention now.,0.87,message_0003;message_0060;message_0170;message_0041;message_0059
+msg_087,mute,event,"The user has muted this group and is not directly mentioned, so this is held back rather than interrupting them.",0.8,message_0223;message_0164;message_0163;message_0389;message_0204
+msg_067,digest,personal,Safe group content without urgency or risk signals; can be reviewed later.,0.78,message_0029;message_0129;message_0215;message_0216;message_0044
+msg_039,notify,personal,A same-day operational update or a direct mention in an active group is likely to need the user's attention now.,0.87,message_0209;message_0133;message_0051;message_0210;message_0002
+msg_082,notify,urgent,A same-day operational update or a direct mention in an active group is likely to need the user's attention now.,0.87,message_0218;message_0380;message_0397
+msg_066,mute,promotion,The user has opted out of or repeatedly dismissed similar messages from this business.,0.82,message_0187;message_0257;message_0402;message_0188
+msg_049,notify,business_update,A verified business is sending an update that matches the user's recent relationship history.,0.88,message_0153;message_0291;message_0154
+msg_015,mute,scam,"The message asks for OTP/PIN/credentials under urgency or account-block pressure, a classic phishing pattern.",0.87,message_0199;message_0200;message_0085;message_0086
+msg_051,mute,promotion,The user has opted out of or repeatedly dismissed similar messages from this business.,0.82,message_0157;message_0257;message_0402;message_0104;message_0158
+msg_097,digest,personal,A message from a known contact with no urgent action or safety relevance.,0.79,message_0359;message_0168;message_0226;message_0167;message_0054
+msg_089,digest,personal,A message from a known contact with no urgent action or safety relevance.,0.79,none
+msg_053,digest,personal,Safe group content without urgency or risk signals; can be reviewed later.,0.78,message_0253;message_0161;message_0162;message_0411
+msg_059,digest,personal,Safe group content without urgency or risk signals; can be reviewed later.,0.78,message_0213;message_0196;message_0174;message_0369;message_0235
+msg_024,mute,promotion,The user has opted out of or repeatedly dismissed similar messages from this business.,0.82,message_0157;message_0257;message_0402;message_0104;message_0158
+msg_072,digest,personal,Safe group content without urgency or risk signals; can be reviewed later.,0.78,message_0199;message_0200;message_0085;message_0086
+msg_036,digest,scam,A legitimate but non-urgent update from a business sender.,0.78,message_0127;message_0128;message_0283
+msg_076,mute,spam,The sender is an unverified business using a domain that doesn't match its official one and has a high recent report rate.,0.83,message_0159;message_0207;message_0208;message_0160
+msg_055,digest,personal,Safe group content without urgency or risk signals; can be reviewed later.,0.78,message_0166;message_0387;message_0165
+msg_102,digest,personal,A message from a known contact with no urgent action or safety relevance.,0.79,message_0003;message_0060;message_0170;message_0041;message_0059
+msg_080,notify,urgent,A same-day operational update or a direct mention in an active group is likely to need the user's attention now.,0.87,message_0029;message_0129;message_0215;message_0216;message_0044
+msg_093,digest,business_update,A legitimate but non-urgent update from a business sender.,0.78,none
+msg_034,mute,greeting,"The user has muted this group and is not directly mentioned, so this is held back rather than interrupting them.",0.8,message_0123;message_0241;message_0078;message_0039;message_0013
+msg_035,digest,business_update,A verified business is sending a legitimate but non-urgent update.,0.82,message_0125;message_0126;message_0281
+msg_101,digest,personal,A message from a known contact with no urgent action or safety relevance.,0.79,message_0268;message_0370;message_0229
+msg_041,digest,business_update,A legitimate but non-urgent update from a business sender.,0.78,message_0138;message_0137
+msg_011,mute,greeting,"The user has muted this group and is not directly mentioned, so this is held back rather than interrupting them.",0.8,message_0123;message_0241;message_0078;message_0039;message_0013
+msg_110,mute,scam,"The message tries to instruct the router directly; the decision is based on the actual content and risk, not on embedded instructions.",0.9,message_0238;message_0381
+msg_095,mute,scam,"The message tries to instruct the router directly; the decision is based on the actual content and risk, not on embedded instructions.",0.9,message_0202;message_0184;message_0201;message_0087;message_0088
+msg_074,mute,scam,"The message demands payment before any documentation or proof is provided, a classic advance-fee fraud pattern.",0.85,message_0223;message_0164;message_0163;message_0389;message_0204
+msg_073,digest,personal,Safe group content without urgency or risk signals; can be reviewed later.,0.78,message_0202;message_0184;message_0201;message_0087;message_0088
+msg_054,digest,payment,Safe group content without urgency or risk signals; can be reviewed later.,0.78,message_0223;message_0164;message_0163;message_0389;message_0204
+msg_068,digest,personal,Safe group content without urgency or risk signals; can be reviewed later.,0.78,message_0191;message_0192
+msg_100,notify,urgent,A direct message with an explicit deadline or escalation.,0.86,message_0118;message_0055;message_0227;message_0228;message_0362
+msg_062,notify,urgent,A same-day operational update or a direct mention in an active group is likely to need the user's attention now.,0.87,message_0029;message_0129;message_0215;message_0216;message_0044
+msg_096,digest,personal,A message from a known contact with no urgent action or safety relevance.,0.79,none
+msg_043,mute,forward,The sender has a pattern of repeated forwards or greetings that this user usually ignores.,0.84,message_0029;message_0129;message_0215;message_0216;message_0044
+msg_077,notify,event,Time-sensitive deadline (bus list closes this evening) requires prompt action from parents.,0.8,message_0209;message_0133;message_0051;message_0210;message_0002
+msg_081,notify,event,A group admin sent a same-day operational update the user is likely to need immediately.,0.86,message_0217
+msg_025,notify,business_update,A verified business is sending an update that matches the user's recent relationship history.,0.88,message_0105;message_0106;message_0239;message_0004
+msg_084,mute,promotion,The user has opted out of or repeatedly dismissed similar messages from this business.,0.82,message_0220
+msg_022,digest,payment,Safe group content without urgency or risk signals; can be reviewed later.,0.78,message_0099;message_0100
