@@ -22,6 +22,88 @@ interrupt the user now, wait, or be muted.
   pipeline (rules + Claude vision OCR + local Whisper ASR + narrow LLM
   refinement), validated against the labeled sample set
 
+## Architecture & Approach
+
+The system is **deterministic-first**: every decision that can be made
+from structured data and pattern matching runs as plain, testable Python.
+An LLM is only invoked where genuine judgment is unavoidable — reading an
+image, transcribing audio, or resolving the small fraction of cases the
+rule engine can't confidently call. The rule engine alone already reaches
+93.33% action accuracy with zero LLM calls; the LLM layer is a targeted
+addition, not the backbone.
+
+The defining design choice is that **Layer 1 (hard safety) is final and
+cannot be overridden by anything downstream, including the LLM layer**.
+`messages.csv` contains planted prompt-injection payloads — text posing
+as a "system note" instructing the router to mark itself `notify`. A
+router that lets a later reasoning step re-evaluate a safety verdict is
+exploitable by construction, so Layer 1 runs as pure pattern matching
+with no LLM involved at all: there's nothing in it to manipulate.
+
+```mermaid
+flowchart TD
+    A["dataset/messages.csv<br/>110 messages: text / image / voice"] --> B
+
+    subgraph B["Media Enrichment (optional, fails soft)"]
+        direction TB
+        B1["Claude vision OCR<br/>→ images"]
+        B2["local Whisper ASR<br/>→ voice notes"]
+    end
+
+    B --> C
+
+    subgraph C["Layer 1 · Hard Safety — FINAL, no override"]
+        direction TB
+        C1["prompt-injection detection"]
+        C2["OTP / credential + urgency pressure"]
+        C3["advance-fee fraud<br/>(payment before proof)"]
+    end
+
+    C -- "flagged" --> Z["mute / scam<br/>(final, skips remaining layers)"]
+    C -- "clear" --> D
+
+    subgraph D["Layer 2 · Personalization"]
+        direction TB
+        D1["group mute state + @mention override"]
+        D2["business verification + relationship history"]
+        D3["repetition / engagement pattern"]
+        D4["notification fatigue"]
+    end
+
+    D --> E
+
+    subgraph E["Layer 3 · Decision Engine"]
+        direction TB
+        E1["message_type classification<br/>(11 categories)"]
+        E2["negation-aware time-urgency detection"]
+        E3["admin-sender + same-day heuristics"]
+    end
+
+    E --> F
+
+    subgraph F["Layer 4 · LLM Refinement (optional)"]
+        direction TB
+        F1["narrow second opinion,<br/>ambiguous group 'event' rows only"]
+        F2["can upgrade digest → notify,<br/>never downgrades a rule verdict"]
+    end
+
+    F --> G["dataset/output.csv<br/>message_id, action, message_type,<br/>reason, confidence, evidence_message_ids"]
+    Z --> G
+```
+
+**Why rules-first instead of LLM-first**: an LLM call on every one of 110
+rows is slower, costs money per run, and — the more important reason —
+is far less auditable than a rule a human can read line by line and
+reason about. When the AI Judge interview asks "why did this specific
+message get muted," the answer for ~90% of rows is a named function in
+`safety_rules.py` or `decision_engine.py`, not "the model decided."
+
+**Why the LLM layer is narrow, not universal**: it's reserved for exactly
+three things — OCR on images, ASR on voice notes, and a targeted
+refinement pass for group "event" messages the rule engine routes to
+`digest` without a clear same-day urgency signal (e.g. a school circular
+that never says the literal word "today"). Everything else stays
+deterministic.
 
 ## Message Notification Router
 
@@ -42,9 +124,19 @@ Read [`problem_statement.md`](./problem_statement.md) for the full task spec, in
 ├── AGENTS.md                         # Rules for AI coding tools + transcript logging
 ├── problem_statement.md              # Full challenge statement
 ├── README.md                         # You are here
+├── code/                             # Solution source (see code/README.md)
+│   ├── data_loader.py
+│   ├── safety_rules.py
+│   ├── personalization_rules.py
+│   ├── decision_engine.py
+│   ├── llm_layer.py
+│   ├── main.py
+│   ├── debug_api.py
+│   └── evaluation/
+│       └── main.py
 └── dataset/
     ├── messages.csv                  # Messages to route
-    ├── output.csv                    # Blank submission template
+    ├── output.csv                    # Predictions (submitted)
     ├── sample_messages.csv           # Solved examples
     ├── users.csv                     # User notification behavior
     ├── groups.csv                    # Group metadata
